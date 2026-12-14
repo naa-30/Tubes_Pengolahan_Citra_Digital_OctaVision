@@ -1,0 +1,32 @@
+LAPORAN KUALITAS DATASET
+============================================================
+Folder train: D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\train
+Folder test : D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test
+
+Jumlah citra per kelas:
+split         test  train
+label                    
+bakso          130    315
+bebek_betutu    97    238
+gado_gado      113    263
+gudeg           82    213
+nasi_goreng    155    366
+pempek         123    286
+rawon          104    235
+rendang         94    237
+sate           154    355
+soto           141    358
+
+Total train=2866  test=1193
+
+Rasio kelas terbesar/terkecil (train): 1.72  -> ada ketimpangan kelas, pakai F1 makro
+
+Citra tidak terbaca: 0
+
+Ukuran citra (px): lebar median=275 [128-402], tinggi median=183 [125-301]
+
+Kelompok citra duplikat (visual): 33
+Kelompok duplikat dengan LABEL BERBEDA (kemungkinan label salah): 0
+Citra TEST yang duplikat dengan citra TRAIN (kebocoran): 14
+Detail: results/duplicates.csv, results/test_leak_files.txt
+Catatan: dHash dapat sesekali salah menandai citra yang sangat mirip; periksa beberapa contoh secara manual.

@@ -1,0 +1,14 @@
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gado_gado\pic_322(1).jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gado_gado\pic_324.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gado_gado\pic_328.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gado_gado\pic_331.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gudeg\gudeg_301.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gudeg\gudeg_306.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\gudeg\gudeg_386.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\nasi_goreng\nasi_goreng_419.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\nasi_goreng\nasi_goreng_312.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\pempek\pempek_206.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\pempek\pempek_202.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\rawon\rawon_318.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\rawon\rawon_295.jpg
+D:\NABIL\KULIAH\Pengolahan Citra Digital\Tubes PCD\pcd_food\data\Indonesian Food Image\Clean_Data\test\soto\soto_136.jpg
