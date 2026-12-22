@@ -55,28 +55,6 @@ dihitung sekali; jalankan `train_eval.py` kedua kalinya jauh lebih cepat. Gunaka
 `--skip-grid` jika ingin lebih cepat saat uji coba, tetapi untuk hasil akhir sebaiknya
 tanpa opsi itu. Jika Anda mengubah parameter di `config.py`, hapus folder `cache/`.
 
-## Keluaran → bagian laporan
-
-| Berkas di `results/` | Dipakai untuk |
-|---|---|
-| `dataset_report.txt`, `fig_class_distribution.png`, `fig_samples.png` | Bab 3 (data) |
-| `fig_preprocessing.png` | Bab 3 (metodologi: pra-pengolahan dan segmentasi) |
-| `fig_class_profiles.png` | Bab 3/4 (alasan warna dan tekstur membedakan kelas) |
-| `ablation_results.md/.csv`, `ablation_chart.png` | Bab 4 (baseline vs usulan, ablasi) |
-| `confusion_*.png`, `report_*.txt` | Bab 4 (analisis per kelas) |
-| `failure_cases_proposed.png`, `predictions_proposed.csv` | Bab 4 (analisis kasus gagal) |
-| `best_params.txt` | Bab 3 (hiperparameter SVM) |
-
-## Hal yang perlu Anda tulis sendiri di laporan
-
-- Angka hasil sebenarnya (jangan memakai angka contoh di mana pun); data tiruan yang dipakai
-  untuk menguji kode ini tidak mewakili dataset asli.
-- Analisis: kelas mana yang sering tertukar dan kenapa (misalnya soto/rawon/bakso yang
-  berkuah, atau sate/rendang yang berwarna cokelat), kapan GrabCut gagal (latar ramai,
-  piring berwarna mirip makanan), dan pengaruh tiap tahap berdasarkan tabel ablasi.
-- Perbedaan hasil akhir dengan rencana di proposal.
-- Keterbatasan: dataset hasil scraping Google Images (label dan latar tidak terkontrol),
-  dan fitur klasik terbatas dibanding deep learning.
 
 ## Struktur berkas
 
